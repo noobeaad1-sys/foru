@@ -1,0 +1,80 @@
+/* ตั้งค่าพื้นฐานสำหรับหน้า Gallery */
+    body {
+        background-image: url(simple-cute-heart-pattern-wallpaper-copules-anniversary_1017-49423.avif);
+        background-color: #ffe2e2; /* สีชมพูอ่อนมากๆ */
+        font-family: 'Arial', sans-serif;
+        text-align: center;
+        padding: 20px;
+        /* สำคัญ: เพื่อให้หน้าจอมือถือไม่โล่งเกินไป */
+        display: flex;
+        justify-content: center;
+        min-height: 100vh;
+    }
+
+    .gallery-container {
+        /* ปรับความกว้างให้พอดีกับมือถือ และไม่กว้างเกินไปในคอม */
+        width: 100%;
+        max-width: 400px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h2 {
+        color: #bf0023;
+        margin-bottom: 30px;
+        font-size: 1.8rem;
+    }
+
+    h3 {
+        color: rgb(221, 55, 124);
+        margin-bottom: 20px;
+        font-size: 1.3rem;
+    }
+
+    /* --- 1. ส่วนตกแต่งรูปภาพให้มีกรอบสีขาว --- */
+    .photo {
+        width: 90%; /* รูปไม่ชิดขอบจอเกินไป */
+        height: auto; /* รักษาอัตราส่วนรูป */
+        
+        /* ใส่กรอบสีขาว */
+        background-color: white; /* พื้นหลังสีขาวหลังรูป */
+        border: 10px solid white; /* กรอบสีขาวหนา 10px */
+        
+        /* ใส่เงาให้ดูมีมิติเหมือนโพลารอยด์ */
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        
+        /* ทำให้ขอบมนเล็กน้อย (ไม่มนมากเท่าเดิมเพื่อให้ดูเป็นกรอบ) */
+        border-radius: 5px;
+        
+        /* ระยะห่าง */
+        margin-bottom: 10px; /* ห่างจากข้อความใต้รูป */
+        
+        /* เอฟเฟกต์ตอนโหลดรูป (Animation) */
+        animation: fadeInPhoto 1.5s ease-out;
+    }
+
+    /* แอนิเมชันให้รูปค่อยๆ โผล่ขึ้นมา */
+    @keyframes fadeInPhoto {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* --- 2. ส่วนตกแต่งข้อความใต้รูป --- */
+    .gallery-container p {
+        color: #666;
+        font-style: italic;
+        margin-bottom: 30px; /* ห่างจากรูปถัดไป */
+        font-size: 0.95rem;
+    }
+
+    /* --- 3. ส่วนตกแต่งปุ่มย้อนกลับ --- */
+    .back-link {
+        display: inline-block;
+        margin-top: 20px;
+        color: #000000;
+        cursor: pointer;
+        text-decoration: underline;
+        font-weight: bold;
+        padding-bottom: 30px; /* เพิ่มพื้นที่ด้านล่างสุด */
+    }

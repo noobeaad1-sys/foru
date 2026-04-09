@@ -1,0 +1,121 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent; 
+        }
+        
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h1 { color: #ff4d6d; margin-bottom: 20px; }
+
+        p { color: #000000; margin-bottom: 20px; }
+
+        .btn-heart {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-heart:hover {
+            transform: scale(1.1);
+            background-color: #ff1a4a;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+            
+        }
+
+
+        /* --- สำหรับมือถือขนาดเล็กเป็นพิเศษ (เช่น iPhone SE) --- */
+        @media (max-width: 330px) {
+            h1 { font-size: 1.3rem; }
+            .container { padding: 20px 15px; }
+        }
+
+        .btn-heart:hover {
+            transform: scale(1.05);
+            background-color: #ff1a4a;
+        }
+
+        .btn-heart:active {
+            transform: scale(0.95); /* เอฟเฟกต์ตอนใช้นิ้วกดในมือถือ */
+        }
+
+
+        .modal-overlay {
+    display: none; /* ซ่อนไว้ก่อนเริ่มต้น */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* สีดำโปร่งแสง */
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ตัวกล่องสีขาวสี่เหลี่ยม */
+.modal-card {
+    background: white;
+    width: 100%;
+    max-width: 320px; /* ขนาดกำลังดีสำหรับโทรศัพท์มือถือ */
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: popUp 0.3s ease-out; /* เอฟเฟกต์เด้งขึ้นมา */
+}
+
+@keyframes popUp {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.modal-card h2 { color: #ff4d6d; margin-bottom: 10px; }
+.modal-card p { color: #666; margin-bottom: 25px; }
+
+/* ปุ่มในกล่องข้อความ */
+.modal-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-go {
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-wait {
+    background: #f0f0f0;
+    color: #888;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}

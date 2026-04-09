@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You</title>
+    <style>
+        body {
+            background-color: #fce4ec;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .thank-you-card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 800px;
+            width: 90%;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .thank-you-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .thank-you-content {
+            flex: 1;
+        }
+
+        .thank-you-content h1 {
+            color: #e93c7c;
+            margin: 0 0 10px 0;
+            font-size: 1.5rem;
+        }
+
+        .thank-you-content p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .back-link {
+            color: #888;
+            cursor: pointer;
+            text-decoration: underline;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .thank-you-card {
+                flex-direction: column;
+                text-align: center;
+            }
+            .thank-you-img {
+                width: 100%;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="thank-you-card">
+        <img src="b947963868603abcfa888e6581e97fe2.gif" alt="Final Memory" class="thank-you-img">
+        
+        <div class="thank-you-content">
+            <h1>แฮร่ ปิดท้ายยยย ✨</h1>
+            <p>ขอบคุณนะอ้วนที่อยู่ด้วยกันมา ก็มีผิดกันบ้าง <br>
+               แต่เราแก้ปัญหาด้วยกันตลอด <br> ขอบคุณที่เข้ามาในชีวิตเค้านะอ้วน <br>
+               รักอ้วนนะ❤️</p>
+            
+            <span class="back-link" onclick="goBack()">ย้อนกลับไปหน้าแรก</span>
+        </div>
+    </div>
+
+    <script>
+        function goBack() {
+            // สั่งให้กระโดดไปที่ไฟล์ index.html
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>
